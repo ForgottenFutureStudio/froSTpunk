@@ -14,6 +14,25 @@ Set within a frozen landscape, the player must develop a settlement around a cen
 
 The project focuses on efficient programming, atmospheric graphics and intuitive mouse-driven gameplay within the limitations of original Motorola 68000 hardware.
 
+## Screenshots
+
+Gameplay screenshots from development build 009,
+running in the Atari ST's 320 × 200, 16-colour mode.
+
+### City and generator
+<img width="640" height="400" alt="froSTpunk_City" src="https://github.com/user-attachments/assets/a8c3ae09-659d-44c8-8e56-e65dae7b55f7" />
+
+### Settlement construction
+<img width="640" height="400" alt="froSTpunk_Construction" src="https://github.com/user-attachments/assets/3684b5fa-1537-4ce9-85ee-b30e2982b196" />
+
+### Resource and workforce management
+<img width="640" height="400" alt="froSTpunk_Resources" src="https://github.com/user-attachments/assets/e65b120a-9eef-42ee-8e8d-48afad38baaa" />
+
+### Medical facilities
+<img width="640" height="400" alt="froSTpunk_Medical" src="https://github.com/user-attachments/assets/a7d90611-d685-4d68-ac1d-51bed9ede68a" />
+
+
+
 ## Development features and objectives
 
 - Central generator and settlement management
